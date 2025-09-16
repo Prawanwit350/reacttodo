@@ -1,0 +1,8 @@
+.course-drop ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.course-drop li {
+  font-size: 0.95rem;
+}
